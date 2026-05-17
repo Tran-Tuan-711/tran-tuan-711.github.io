@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Lê Anh Tuấn | Portfolio</title>
+    <meta name="description" content="Portfolio cá nhân của Trần Lê Anh Tuấn - Sinh viên Công nghệ phần mềm, Đại học Công Thương">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HIỆU ỨNG NỀN: Các hạt sáng di chuyển phía sau ===== -->
+    <div id="particles-bg" aria-hidden="true"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AT<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Trang chủ</a></li>
+                <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                <li><a href="#skills" class="nav-link">Kỹ năng</a></li>
+                <li><a href="#education" class="nav-link">Học vấn</a></li>
+                <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+            </ul>
+            <!-- Nút hamburger cho mobile -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content reveal">
+                <p class="hero-greeting">Xin chào, mình là</p>
+                <h1 class="hero-name">
+                    Trần Lê<br>
+                    <span class="hero-name-highlight">Anh Tuấn</span>
+                </h1>
+                <div class="hero-typewriter">
+                    <span class="typewriter-label">~ </span>
+                    <span id="typewriter" class="typewriter-text"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-desc">
+                    Sinh viên năm 3 chuyên ngành Công nghệ phần mềm tại Đại học Công Thương. 
+                    Đam mê xây dựng các ứng dụng web hiện đại và giải quyết vấn đề bằng code.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i data-lucide="send" class="btn-icon"></i>
+                        Liên hệ ngay
+                    </a>
+                    <a href="#skills" class="btn btn-outline">
+                        <i data-lucide="code-2" class="btn-icon"></i>
+                        Xem kỹ năng
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual reveal reveal-delay-1">
+                <div class="hero-avatar-wrapper">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring avatar-ring-2"></div>
+                    <!-- THẺ AVATAR: Thay ảnh tại đây bằng ảnh thật của bạn -->
+                    <div class="hero-avatar">
+                        <div class="avatar-placeholder">
+                            <i data-lucide="user" class="avatar-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Các badge nhỏ bay quanh avatar -->
+                <div class="floating-badge badge-1">
+                    <i data-lucide="braces" class="badge-icon"></i>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i data-lucide="database" class="badge-icon"></i>
+                </div>
+                <div class="floating-badge badge-3">
+                    <i data-lucide="globe" class="badge-icon"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mũi tên scroll xuống -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <i data-lucide="chevrons-down" class="scroll-icon"></i>
+        </a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">&lt;giới thiệu&gt;</span>
+                <h2 class="section-title">Về Bản Thân</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        Mình là <strong>Trần Lê Anh Tuấn</strong>, sinh ngày <strong>07/11/2005</strong>. 
+                        Hiện tại mình đang là sinh viên năm 3 tại <strong>Đại học Công Thương</strong>, 
+                        chuyên ngành <strong>Công nghệ phần mềm</strong>.
+                    </p>
+                    <p>
+                        Mình luôn tìm tòi và học hỏi những công nghệ mới, đặc biệt trong lĩnh vực 
+                        phát triển web. Mục tiêu của mình là trở thành một lập trình viên Full-stack 
+                        có khả năng xây dựng các sản phẩm web chất lượng cao.
+                    </p>
+                </div>
+                <div class="about-stats reveal reveal-delay-1">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="7">0</div>
+                        <div class="stat-label">Công nghệ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">Năm học</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">% Đam mê</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">&lt;kỹ năng&gt;</span>
+                <h2 class="section-title">Kỹ Năng Của Tôi</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Card C# -->
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #68217A;">
+                        <span class="skill-icon-text">C#</span>
+                    </div>
+                    <h3 class="skill-name">C#</h3>
+                    <p class="skill-desc">Lập trình hướng đối tượng, .NET Framework</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                </div>
+                <!-- Card HTML -->
+                <div class="skill-card reveal reveal-delay-1" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #E44D26;">
+                        <span class="skill-icon-text">&lt;/&gt;</span>
+                    </div>
+                    <h3 class="skill-name">HTML</h3>
+                    <p class="skill-desc">Semantic HTML5, cấu trúc web chuẩn SEO</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                </div>
+                <!-- Card CSS -->
+                <div class="skill-card reveal reveal-delay-2" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #1572B6;">
+                        <span class="skill-icon-text">{ }</span>
+                    </div>
+                    <h3 class="skill-name">CSS</h3>
+                    <p class="skill-desc">Responsive Design, Flexbox, Grid, Animations</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+                <!-- Card JavaScript -->
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #F7DF1E;">
+                        <span class="skill-icon-text">JS</span>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-desc">ES6+, DOM, Async/Await, Fetch API</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <!-- Card NodeJS -->
+                <div class="skill-card reveal reveal-delay-1" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #339933;">
+                        <span class="skill-icon-text">N</span>
+                    </div>
+                    <h3 class="skill-name">NodeJS</h3>
+                    <p class="skill-desc">Runtime JavaScript phía server</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                </div>
+                <!-- Card ExpressJS -->
+                <div class="skill-card reveal reveal-delay-2" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #ffffff;">
+                        <span class="skill-icon-text">Ex</span>
+                    </div>
+                    <h3 class="skill-name">ExpressJS</h3>
+                    <p class="skill-desc">Xây dựng REST API, Middleware, Routing</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                </div>
+                <!-- Card Github -->
+                <div class="skill-card reveal reveal-delay-1" data-tilt>
+                    <div class="skill-icon-wrapper" style="--accent: #f0f0f0;">
+                        <i data-lucide="github" class="skill-lucide-icon"></i>
+                    </div>
+                    <h3 class="skill-name">GitHub</h3>
+                    <p class="skill-desc">Quản lý mã nguồn, Git workflow, CI/CD</p>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section id="education" class="education-section">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">&lt;học vấn&gt;</span>
+                <h2 class="section-title">Hành Trình Học Tập</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-year">2023 - Nay</span>
+                        <h3>Đại học Công Thương</h3>
+                        <p class="timeline-major">Chuyên ngành: Công nghệ phần mềm</p>
+                        <p>Sinh viên năm 3 đang theo học và nghiên cứu các công nghệ phát triển phần mềm hiện đại, bao gồm lập trình web, cơ sở dữ liệu, và kỹ thuật phần mềm.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal reveal-delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-year">2020 - 2023</span>
+                        <h3>THPT</h3>
+                        <p>Hoàn thành chương trình THPT, bắt đầu yêu thích lĩnh vực Công nghệ thông tin và lập trình.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-tag">&lt;liên hệ&gt;</span>
+                <h2 class="section-title">Kết Nối Với Tôi</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <p class="contact-desc">
+                        Nếu bạn muốn hợp tác, trao đổi kiến thức, hoặc chỉ đơn giản là muốn kết nối — 
+                        hãy gửi tin nhắn cho mình nhé!
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:example@email.com" class="contact-link-item">
+                            <i data-lucide="mail" class="contact-icon"></i>
+                            <span>agtuan2005@email.com</span>
+                        </a>
+                        <a href="https://github.com/Tran-Tuan-711" target="_blank" class="contact-link-item">
+                            <i data-lucide="github" class="contact-icon"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                        <a href="#" class="contact-link-item">
+                            <i data-lucide="phone" class="contact-icon"></i>
+                            <span>0364 109 412</span>
+                        </a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form glass-card reveal reveal-delay-1">
+                    <div class="form-group">
+                        <label for="formName">Họ tên</label>
+                        <input type="text" id="formName" placeholder="Nhập họ tên của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formEmail">Email</label>
+                        <input type="email" id="formEmail" placeholder="Nhập email của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage">Tin nhắn</label>
+                        <textarea id="formMessage" rows="4" placeholder="Viết tin nhắn..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <i data-lucide="send" class="btn-icon"></i>
+                        Gửi tin nhắn
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Trần Lê Anh Tuấn. Built with <span class="footer-heart">&hearts;</span> & Code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
